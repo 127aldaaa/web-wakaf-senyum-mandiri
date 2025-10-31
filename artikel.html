@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artikel</title>
+  <link rel="shortcut icon" href="logo wakaf 1.jpg">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Lucida Sans', sans-serif;
+      background-color: #f8f9fa;
+      color: #333;
+      line-height: 1.7;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h1 {
+      text-align: center;
+      color: #29c531;
+      margin-bottom: 40px;
+      font-size: 2rem;
+    }
+
+    .articles {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h2 {
+      color: #ff9800;
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .card-content p {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    .read-btn {
+      background: #29c531;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: background 0.3s ease;
+    }
+
+    .read-btn:hover {
+      background: #228a27;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      padding: 20px;
+      color: white;
+      background: linear-gradient(135deg, #29c531, #ff9800);
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Artikel & Inspirasi</h1>
+    <h1>Wakaf Senyum Mandiri</h1>
+
+    <div class="articles">
+      <!-- Artikel 1 -->
+      <div class="card">
+        <img src="sampul artikel.jpg" alt="Makna Berwakaf di Era Digital">
+        <div class="card-content">
+          <h2>Makna Berwakaf di Era Digital</h2>
+          <p>Bagaimana teknologi mengubah cara kita beramal dan menjaga amanah wakaf di dunia modern...</p>
+          <a href="sampul artikel.jpg" class="read-btn">Baca Selengkapnya →</a>
+        </div>
+      </div>
+
+      <!-- Artikel 2 -->
+      <div class="card">
+        <img src="sampul artikel.jpg" alt="Wakaf Produktif untuk Pendidikan Umat">
+        <div class="card-content">
+          <h2>Wakaf Produktif untuk Pendidikan Umat</h2>
+          <p>Wakaf tidak hanya tentang membangun masjid, tapi juga mencetak generasi berilmu dan mandiri...</p>
+          <a href="sampul artikel.jpg" class="read-btn">Baca Selengkapnya →</a>
+        </div>
+      </div>
+
+      <!-- Artikel 3 -->
+      <div class="card">
+        <img src="sampul artikel.jpg" alt="Dari Sedekah Menuju Wakaf Produktif">
+        <div class="card-content">
+          <h2>Dari Sedekah Menuju Wakaf Produktif</h2>
+          <p>Langkah sederhana yang bisa mengubah donasi biasa menjadi manfaat abadi untuk umat...</p>
+          <a href="sampul artikel.jpg" class="read-btn">Baca Selengkapnya →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Wakaf Senyum Mandiri | Menebar Sejuta Manfaat</p>
+  </footer>
+</body>
+</html>

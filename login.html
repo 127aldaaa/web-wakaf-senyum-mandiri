@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Wakaf Senyum Mandiri</title>
+  <link rel="stylesheet" href="landing-page.html">
+  <style>
+    body {
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #2e7d32, #ff9800); 
+    }
+
+    .login-container {
+      background: #fff;
+      color: #ff9800;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+      width: 350px;
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+    .login-container h2 {
+      margin-bottom: 20px;
+      color: #2e7d32; 
+    }
+    .input-group {
+      margin-bottom: 15px;
+      text-align: left;
+    }
+
+    .input-group label {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 5px;
+      color: #333;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      outline: none;
+      transition: border 0.3s;
+    }
+
+    .input-group input:focus {
+      border: 1px solid #2e7d32;
+    }
+
+    .btn-login {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #2e7d32, #ff9800);
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .btn-login:hover {
+      transform: scale(1.05);
+    }
+
+    .extra-links {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    .extra-links a {
+      color: #ff9800;
+      text-decoration: none;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h1>LOGIN ADMIN</h1>
+    <h2>Wakaf Senyum Mandiri</h2>
+    <form id="loginForm">
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input type="text" id="email" name="email" placeholder="Masukkan email" required>
+      </div>
+      <div class="input-group">
+        <label for="password">Kata Sandi</label>
+        <input type="password" id="password" name="password" placeholder="Masukkan kata sandi" required>
+      </div>
+      <button type="submit" class="btn-login">Login</button>
+    </form>
+    <div class="extra-links">
+      <p><a href="#">Lupa kata sandi?</a></p>
+      <p>Belum punya akun? <a href="#">Daftar</a></p>
+    </div>
+  </div>
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const email = document.getElementById("email").value.trim().toLowerCase();
+      const password = document.getElementById("password").value.trim();
+
+      const validEmail = "wakafinsanmandiri@gmail.com";
+      const validPassword = "pemudamandiri25";
+
+      console.log("Email:", email);
+      console.log("Password:", password);
+
+      if (email === validEmail && password === validPassword) {
+        localStorage.setItem("loggedIn", "true");
+        window.location.href = "landing-page.html";
+      } else {
+        alert("Email atau kata sandi salah!");
+      }
+    });
+  </script>
+</body>
+</html>
